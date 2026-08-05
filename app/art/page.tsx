@@ -1,0 +1,2 @@
+import Gallery from "./Gallery";import SiteHeader from "../SiteHeader";
+export default function ArtPage(){return <main><SiteHeader close/><section className="gallery-head shell reveal is-visible"><p>Personal practice · 作品集</p><h1>Art, observations<br/>& <em>small worlds.</em></h1><div><span>Digital & traditional</span><span>2019—2026</span><span>Click to explore</span></div></section><section className="shell gallery-wrap"><Gallery/></section></main>}
